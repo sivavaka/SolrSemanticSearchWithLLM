@@ -1,0 +1,5 @@
+com\sivavaka\solr\plugins\OllamaProcessor.class
+com\sivavaka\solr\plugins\OllamaEmbeddingService.class
+com\sivavaka\solr\plugins\SemanticQueryParserPlugin$1.class
+com\sivavaka\solr\plugins\SemanticQueryParserPlugin.class
+com\sivavaka\solr\plugins\OllamaProcessorFactory.class
